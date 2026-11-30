@@ -24,7 +24,7 @@ Požadavky: `docs/pozadavky.md`. Architektura a rozhodnutí: `docs/architektura.
   - `uv sync` – nainstaluje závislosti podle `uv.lock`
   - `uv add <balíček>` / `uv add --dev <balíček>` – přidá závislost (nikdy `pip install`)
   - `uv run <příkaz>` – spustí příkaz ve virtuálním prostředí (např. `uv run sale-shopping-agent`)
-- Skills pro Python (`python-dev`, `python-refactor`) jsou v `.claude/skills/`. Při rozporu s tímto souborem platí tento soubor (viz `.claude/skills/README.md`).
+- Skills pro Python (`python-dev`, `python-refactor`, `coding-standards`, `testing`, `tooling`) jsou v `.claude/skills/`. Při rozporu s tímto souborem platí tento soubor (viz `.claude/skills/README.md`).
 - Kód je v `src/sale_shopping_agent/` (tzv. src layout), testy budou v `tests/`.
 - **Databáze:** PostgreSQL i SQLite. SQL piš tak, aby fungovalo v obou, pokud architektura neurčí jinak. Rozdíly dokumentuj.
 - **Lokální model přes Ollama:** používá se pro **jednoduché a dobře ohraničené úlohy** (např. vytažení ceny a gramáže z textu, párování názvů zboží, krátká shrnutí). Nepoužívá se tam, kde je potřeba návrh, složitá logika nebo práce s více soubory.
