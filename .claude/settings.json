@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "python-skills": {
+      "source": {
+        "source": "github",
+        "repo": "1y33/python-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "python-skills@python-skills": true
+  }
+}
